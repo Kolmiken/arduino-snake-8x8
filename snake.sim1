@@ -1,0 +1,45 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="Uno-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-104,-4" rotation="0" hflip="1" vflip="1" label="Uno-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="snake.hex" Auto_Load="false" saveEepr="true" MainMcu="true" eeprom="0,0,0," SerialMon="-1" />
+</item>
+
+<item itemtype="AudioOut" CircId="AudioOut-2" mainComp="false" Show_id="false" Show_Val="false" Pos="180,96" rotation="0" hflip="1" vflip="1" label="AudioOut-2" idLabPos="-20,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="8 Ω" Frequency="1 kHz" />
+
+<item itemtype="KY023" CircId="KY023-3" mainComp="false" Show_id="false" Show_Val="false" Pos="52,-112" rotation="0" hflip="1" vflip="1" label="KY023-3" idLabPos="-34,20" labelrot="-90" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Max72xx_matrix" CircId="Max72xx_matrix-4" mainComp="false" Show_id="true" Show_Val="false" Pos="-180,-40" rotation="0" hflip="1" vflip="1" label="Max72xx_matrix-4" idLabPos="-32,-58" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" />
+
+<item itemtype="Hd44780" CircId="Hd44780-10" mainComp="false" Show_id="true" Show_Val="false" Pos="104,-88" rotation="0" hflip="1" vflip="1" label="Hd44780-10" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="AudioOut-2-lPin" endpinid="Uno-1-8" pointList="164,88,-96,88,-96,84" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="AudioOut-2-rPin" endpinid="Uno-1-GND1" pointList="164,96,164,84,48,84" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="KY023-3-sw" endpinid="Uno-1-2" pointList="56,-76,-96,-76,-96,28" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="KY023-3-vrx" endpinid="Uno-1-A1" pointList="40,-76,48,-76,48,44" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="KY023-3-vry" endpinid="Uno-1-A0" pointList="48,-76,48,52" />
+
+<item itemtype="Connector" uid="Connector-33" startpinid="Hd44780-10-PinRS" endpinid="Uno-1-3" pointList="120,-80,-96,-80,-96,36" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="Hd44780-10-PinRW" endpinid="Uno-1-GND0" pointList="128,-80,128,76,48,76" />
+
+<item itemtype="Connector" uid="Connector-35" startpinid="Hd44780-10-PinEn" endpinid="Uno-1-4" pointList="136,-80,-96,-80,-96,44" />
+
+<item itemtype="Connector" uid="Connector-36" startpinid="Hd44780-10-dataPin4" endpinid="Uno-1-5" pointList="176,-80,-96,-80,-96,52" />
+
+<item itemtype="Connector" uid="Connector-37" startpinid="Hd44780-10-dataPin5" endpinid="Uno-1-6" pointList="184,-80,-96,-80,-96,60" />
+
+<item itemtype="Connector" uid="Connector-38" startpinid="Hd44780-10-dataPin6" endpinid="Uno-1-7" pointList="192,-80,-96,-80,-96,68" />
+
+<item itemtype="Connector" uid="Connector-40" startpinid="Hd44780-10-dataPin7" endpinid="Uno-1-9" pointList="200,-80,-96,-80,-96,92" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="Max72xx_matrix-4PinDin" endpinid="Uno-1-11" pointList="-200,12,-200,108,-96,108" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="Max72xx_matrix-4PinCS" endpinid="Uno-1-10" pointList="-192,12,-192,100,-96,100" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="Max72xx_matrix-4PinSck" endpinid="Uno-1-13" pointList="-208,12,-208,124,-96,124" />
+
+</circuit>
