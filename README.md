@@ -11,7 +11,7 @@ https://github.com/Kolmiken/arduino-snake-8x8/blob/main/Desktop%202026.12.21%20-
 * `README.md` — описание проекта и инструкция по запуску.
 * `snake.sim1` — схема проекта для симулятора SimulIDE.
 * `snake.ino` — исходный код прошивки для Arduino Uno.
-* `snake.ino.hex` — скомпилированный бинарный файл прошивки.
+* `snake.ino.hex` — скомпилированный файл прошивки.
 * `demo.mp4` — демонстрация работы проекта.
 
 ## 🚀 Как запустить проект в SimulIDE
